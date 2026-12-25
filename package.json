@@ -1,0 +1,6 @@
+{
+  "name": "campus-bite", "version": "1.0.0", "private": true, "type": "module",
+  "description": "Campus cafeteria ordering in vanilla HTML, CSS and JavaScript",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": { "start": "node server/index.js", "test": "node --test tests/api.test.js", "check": "node --check server/index.js && node --check server/db.js && node --check public/app.js && node --check public/views.js", "admin": "node server/admin.js", "reset-password": "node server/reset.js" }
+}

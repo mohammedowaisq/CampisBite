@@ -1,0 +1,22 @@
+CAMPUS BITE - QUICK START
+
+1. Install Node.js 24 or newer.
+2. Extract this ZIP completely.
+3. Open CREATE-ADMIN.cmd to create your cafeteria administrator.
+4. Open START-WINDOWS.cmd to run the server.
+5. Visit http://127.0.0.1:3000 in your browser.
+
+On macOS/Linux, open a terminal in this folder:
+  npm run admin
+  npm start
+
+Register a student through the website.
+Log in to Admin access in a separate private/incognito browser window.
+
+No npm install, paid APIs, Supabase account or default shared password needed.
+The SQLite database and sample menu are created automatically.
+
+The website needs its included server. Do not double-click index.html.
+UPI is a labelled demo; it does not transfer money.
+
+Read README.md for features, testing, password recovery, hosting and team demo steps.
